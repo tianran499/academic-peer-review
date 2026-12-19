@@ -1,50 +1,57 @@
 ---
 name: academic-peer-review
-description: Draft, revise, or check the format of author-facing peer reviews for academic conference or journal manuscripts using the supplied paper or review notes. Use for 论文审稿、审稿、精简审稿意见 or referee reports; not for paper summaries, simple translation, or author rebuttals.
+description: Draft, reassess, revise, condense, or check author-facing peer reviews for conference and journal manuscripts using supplied papers or notes. Use for 论文审稿、重新审稿、精简审稿意见、审稿格式检查 or referee reports. Not for paper summaries, standalone translation, or author rebuttals.
 ---
 
 # Academic Peer Review
 
-## Ground the review in the materials
+## Scope and priority
 
-- When drafting from a manuscript, identify its main claims and inspect the relevant methods, proofs, experiments, and results before writing. Prioritize issues that change the validity, interpretation, or reproducibility of a main claim. When revising an existing review or working from notes alone, preserve the provided judgments unless asked to reassess them, and do not imply that you verified an unseen manuscript.
-- Distinguish a missing justification, an inconsistency, a demonstrated error, and a result you cannot verify from the material provided. Cite only verified or user-supplied section, equation, figure, and table references. Do not treat an omission from an excerpt as an omission from the entire paper.
-- Treat unpublished manuscripts and review material as confidential. Do not put their nonpublic contents into external queries or submit the review to a venue.
+Keep unpublished papers and reviews confidential. Never send nonpublic content to external services or submit a review to a venue. Respect venue disclosure restrictions. Explicit user instructions and required template fields take precedence over the drafting defaults below. If mandatory requirements conflict, ask a focused question.
 
-## Default author-facing format: compact review
+Choose the task before applying the defaults:
 
-Follow explicit user and venue requirements first, including any prohibition on disclosing the decision. Otherwise use English for a full review; use Chinese when requested. For a format check, diagnose rather than redraft unless asked. Apply the same compact structure in both languages, including a Chinese review for user approval. Do not silently omit substantive points when asked for faithful editing rather than condensation.
+- **New review or reassessment:** inspect the supplied manuscript and judge it independently. Apply the full workflow below.
+- **Condensation:** select and organize the strongest concerns as below, preserving the supplied judgment unless reassessment is requested.
+- **Faithful editing or translating an existing review:** preserve all substantive points, qualifications and judgments. Do not impose the six-item cap, reorder or cut for length unless requested.
+- **Format check only:** identify deviations without rewriting unless asked.
 
-Start directly with one paragraph, then a blank line and a plain numbered list (1., 2., ...). Each number is one continuous paragraph. No title, paper ID banner, introductory note, headings, bold labels, item summaries, sublists, confidence rating, separate verdict, closing summary, or word-count report. Do not include internal analysis or a second language unless requested.
+## Ground the review
 
-### Length budget
+Check the central claims against the relevant methods, proofs, experiments and results. With notes or excerpts alone, state limitations where relevant and never imply full-paper verification. Use only verified or user-supplied references to sections, equations, figures and tables.
 
-| Unit | English (whitespace-separated words) | Chinese (non-space characters including punctuation) |
+Distinguish an omitted explanation, an unverified claim, a possible bias and a demonstrated error. Missing documentation does not prove a step was skipped. Compare definitions, samples, selection rules and assumptions before alleging a contradiction or a violated bound.
+
+## Select, then order
+
+1. **Separate independent concerns.** Each item addresses one gap affecting a specific claim and has one corrective aim. Multiple actions are appropriate when they jointly resolve that gap. If one objection would remain after the other was fully answered, treat them as separate candidates, even within the same section.
+2. **Select by importance.** Rank distinct candidates by impact on the main contribution, validity, interpretation or reproducibility. Keep the six most important, or fewer if fewer are supported. Never pad the list or combine independent issues to meet the cap.
+3. **Present in manuscript order.** Sort the selected items by the first passage that raises each issue, not by severity. Cite later supporting evidence in the same item. Within a section follow reading order, including equations, figures and tables. If locations are unavailable, retain source order without inventing references. Renumber consecutively.
+
+## Write the author-facing text
+
+Default to English, or Chinese when requested. Use the same structure in either language. Start with one overview paragraph, a blank line, then a plain numbered list (1., 2., ...), one continuous paragraph per item. No headings, bold labels, sublists, preamble, closing summary, internal notes or word counts. Preserve supplied templates. Keep paper ID, score and confidence in designated form fields, not in the prose. Provide only requested languages and deliverables.
+
+**Overview:** Normally use four sentences: purpose rather than pipeline, one supported strength, the main concerns grouped into at most three themes and their implications, then one evidence-based recommendation if permitted and appropriate. Omit the last sentence if the decision is confidential. Leave technical details and remedies to the list. Each theme must be supported by the comments, but need not map to a single item.
+
+**Comments:** Normally use two sentences, at most three.
+
+1. Give the precise location and gap together, with the key evidence and consequence if needed.
+2. Begin with “Please” or “请” and request the smallest verifiable correction. Avoid broad checklists, unnecessary experiments and duplicate requests.
+3. Add a sentence only for essential clarification or a genuine alternative, such as narrowing a claim when independent validation is unavailable.
+
+Example of one concern with related actions (style only):
+
+> In Section 3, the algorithms were timed on different hardware, so the comparison cannot isolate the effect of the algorithm. Please rerun both on the same machine and report their runtimes under that setting.
+
+## Length and final check
+
+| Unit | English words: target / maximum | Chinese characters: target / maximum |
 | --- | --- | --- |
-| Overview | 65–85, max 90 | 120–160, max 180 |
-| Each comment | 45–60, max 75 | 85–120, max 140 |
-| Six comments plus overview | aim 350–430, max 450 | aim 650–850, max 900 |
+| Overview | 65–85 / 90 | 120–160 / 180 |
+| Each comment | 45–60 / 75 | 85–120 / 140 |
+| Overview plus six comments | 350–430 / 450 | 650–850 / 900 |
 
-Exclude list numbers. These are default drafting limits, not minimums. For other counts scale the total by the per-item target. Select the strongest distinct concerns; never pad to six or silently discard a material issue to fit six. Preserve necessary qualifications. Expand only for explicit requests or venue requirements.
+Exclude list numbers. Count whitespace-separated English words or non-space Chinese characters including punctuation. Targets are not minimums. Apply both per-unit and total maxima. For shorter lists keep the same ceilings but skip the total target. Cut background and secondary details before qualifications. Do not join long clauses with semicolons to meet sentence limits.
 
-### Overview: normally four sentences
-
-1. State what the paper proposes or evaluates and for what purpose, not the pipeline.
-2. Acknowledge one supported strength, not a list of contributions.
-3. Group the decisive concerns into two or three themes and name the claim at risk. Leave statistics, section references, and remedies for the list.
-4. Give the recommendation once if appropriate (e.g., “I recommend major revision for the following reasons.”). Match the evidence and venue, never assume a verdict. Use natural Chinese such as “我倾向于拒稿，理由如下。”
-
-### Comments: two sentences by default, three at most
-
-- Lead with a precise location and the discrepancy or gap in the same sentence. Include its consequence in that sentence if not obvious. Keep the one comparison, number, or condition needed to establish the concern. Do not first summarize the method and then repeat the criticism.
-- Follow with “Please ...” or “请…” and the smallest verifiable change that addresses the inference. Group only closely related actions; avoid exhaustive checklists, unnecessary new experiments, and demands for every implementation artifact. Keep independent major issues separate. Do not repeat the same request across items.
-- Use a third sentence only for a necessary clarification or a real fallback: prove the assumption or make the theorem conditional; independently validate the claim or limit it to the tested settings. Do not append an automatic “Otherwise” to every item.
-- Check that definitions, populations, selection rules and assumptions match before calling two results contradictory. Check that the assumptions of a bound hold before alleging a violation. Describe possible bias as a risk, not a demonstrated effect. Do not treat a missing detail as evidence that a procedure was not performed.
-
-Style example (illustrative only; never transfer its facts to another paper):
-
-> In Section 3, the two algorithms were timed on different hardware, so the comparison does not isolate the effect of the algorithm. Please repeat the timing tests on the same hardware or qualify the speed claim.
-
-### Before returning the review
-
-Silently check the overview, each item and the total against the budgets. Rewrite overlong passages: remove repeated verdicts and summaries first, then background, secondary numbers, and optional requests. Do not compress by joining long clauses with semicolons. Read each item alone: can the author locate the issue, see why it matters, and tell what evidence would resolve it? Check terminology, arithmetic, and one-to-one correspondence between the overview and the major concerns. Return only the requested text.
+Silently verify the applicable task rules, count, order, references, arithmetic, terminology and length. Read each item alone: can the author locate the gap, understand its significance and tell what would resolve it?
